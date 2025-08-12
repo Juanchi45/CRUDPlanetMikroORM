@@ -1,0 +1,37 @@
+### GET all planets
+http://localhost:3000/api/planets
+
+### POST a planet
+# @name createDeathStar
+POST http://localhost:3000/api/planets
+Content-Type: application/json
+
+{
+  "name": "Death Star",
+  "description": "The most dangerous in the galaxy",
+  "posX": 387,
+  "posY": 305,
+  "posZ": 210
+}
+
+### ID
+@id = {{createDeathStar.response.body.data.id}}
+
+### GET one planet
+GET http://localhost:3000/api/planets/{{id}}
+
+### PUT modificar planet
+PUT http://localhost:3000/api/planets/{{id}}
+Content-Type: application/json
+
+{
+  "name": "Hoth",
+  "description": "Snow zone",
+  "posX": 150,
+  "posY": 87,
+  "posZ": 210
+}
+
+### DELETE
+@idToDelete = {{createDeathStar.response.body.data.id}}
+DELETE http://localhost:3000/api/planets/{{idToDelete}}
