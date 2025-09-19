@@ -1,0 +1,30 @@
+### GET ALL
+GET http://localhost:3000/api/planets/galaxies
+
+### POST
+# @name createGalaxy
+POST http://localhost:3000/api/planets/galaxies
+Content-Type: application/json
+
+{
+  "name": "TestGalaxy",
+  "description": "This is a test!"
+}
+
+### ID
+@id = {{createGalaxy.response.body.data.id}}
+
+### GET ONE
+GET http://localhost:3000/api/planets/galaxies/{{id}}
+
+### PUT
+PUT http://localhost:3000/api/planets/galaxies/{{id}}
+Content-Type: application/json
+
+{
+  "name":"GalaxyTestPut",
+  "description": "This is a test of PUT"
+}
+
+### DELETE
+DELETE http://localhost:3000/api/planets/galaxies/{{id}} 

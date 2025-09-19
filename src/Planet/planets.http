@@ -11,7 +11,8 @@ Content-Type: application/json
   "description": "The most dangerous in the galaxy",
   "posX": 387,
   "posY": 305,
-  "posZ": 210
+  "posZ": 210,
+  "galaxy": 1
 }
 
 ### ID
